@@ -1,14 +1,14 @@
 {
   "pos": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
+    "versionCode": 3,
+    "versionName": "1.0.2",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_POS.apk",
-    "changelog": "• แก้ไขระบบ QR Code เชื่อมต่อสาขาเป็นแบบ 100% Offline SVG\n• เพิ่มระบบคัดลอกรหัสเชื่อมต่อสาขาแบบด่วน (One-Click Copy)\n• เพิ่มความเสถียรของระบบความปลอดภัย 4 ชั้น"
+    "changelog": "• แก้ปัญหา QR Code แสดงผลเป็นแบบ Vector SVG ออฟไลน์ 100%\n• เพิ่มระบบสุ่มรหัสจับคู่ด่วน 6 หลัก (Quick Pairing Code เช่น BL-8942)\n• เพิ่มปุ่มรีเฟรช QR และคัดลอกรหัสสาขา"
   },
   "boss": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
+    "versionCode": 3,
+    "versionName": "1.0.2",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_Boss.apk",
-    "changelog": "• เพิ่มระบบสแกน QR Code ด้วยกล้องเชื่อมต่อสาขาหน้าร้านอัตโนมัติ (Live Camera QR Scanner)\n• เพิ่มระบบวางรหัสเชื่อมต่อสาขา (Paste Branch Code)\n• รองรับระบบหลายสาขา (Multi-Branch Manager)\n• เพิ่มปุ่มเลือกดูและจัดการสาขาอิสระ"
+    "changelog": "• เพิ่มระบบพิมพ์รหัสสาขา 6 หลักเชื่อมต่อทันที (Quick Code Connect)\n• ปรับปรุงระบบสแกนกล้องสด QR Code (jsQR Engine)\n• รองรับระบบหลายสาขา (Multi-Branch Manager)"
   }
 }
