@@ -2,13 +2,13 @@
   "pos": {
     "versionCode": 1,
     "versionName": "1.0.0",
-    "apkUrl": "https://github.com/projectbtwentytwo-art/blfoodshop-pos/raw/main/apk/JokeBangkok_POS.apk",
+    "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/JokeBangkok_POS.apk",
     "changelog": "• ระบบรักษาความปลอดภัย 4 ชั้น (Anti-Reverse Engineering)\n• ไอคอน 3D Master สัญลักษณ์ตัว S สีทอง\n• รองรับระบบ In-App Auto Update ผ่าน GitHub"
   },
   "boss": {
     "versionCode": 1,
     "versionName": "1.0.0",
-    "apkUrl": "https://github.com/projectbtwentytwo-art/blfoodshop-pos/raw/main/apk/Bonk_Boss_Owner.apk",
+    "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/Bonk_Boss_Owner.apk",
     "changelog": "• ระบบรักษาความปลอดภัย 4 ชั้น (Anti-Reverse Engineering)\n• ไอคอน 3D Master สัญลักษณ์ตัว ฿ สีทอง\n• รองรับระบบ In-App Auto Update ผ่าน GitHub"
   }
 }
