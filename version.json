@@ -1,14 +1,14 @@
 {
   "pos": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
+    "versionCode": 4,
+    "versionName": "1.0.3",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_POS.apk",
-    "changelog": "• แก้ปัญหา QR Code แสดงผลเป็นแบบ Vector SVG ออฟไลน์ 100%\n• เพิ่มระบบสุ่มรหัสจับคู่ด่วน 6 หลัก (Quick Pairing Code เช่น BL-8942)\n• เพิ่มปุ่มรีเฟรช QR และคัดลอกรหัสสาขา"
+    "changelog": "• จัดระเบียบหน้าสรุปยอดหน้าร้าน คลีนตา ลดความเสี่ยงพนักงานกดผิด\n• ย้ายการตั้งค่าระบบ, Google Sheets URL และ QR เชื่อมต่อ ไปไว้ในหน้าต่าง Settings ชั้นใน ล็อคด้วย PIN\n• เพิ่มระบบเงินทอนตั้งต้น (Opening Cash Float) และคำนวณเงินสด ขาด/เกิน (Over/Short)\n• เพิ่มระบบเช็คลิสต์ของใกล้หมดตอนปิดร้าน (Stock Depletion Alert)\n• เพิ่มระบบตัวกรองดูยอดขายย้อนหลัง (วันนี้, 7 วัน, เดือน, ปี, กำหนดวันเอง)"
   },
   "boss": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
+    "versionCode": 4,
+    "versionName": "1.0.3",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_Boss.apk",
-    "changelog": "• เพิ่มระบบพิมพ์รหัสสาขา 6 หลักเชื่อมต่อทันที (Quick Code Connect)\n• ปรับปรุงระบบสแกนกล้องสด QR Code (jsQR Engine)\n• รองรับระบบหลายสาขา (Multi-Branch Manager)"
+    "changelog": "• เพิ่มระบบจัดการเมนู & ราคาของสาขาโดยตรงจากแอปเจ้าของ (Branch Menu Manager)\n• เพิ่มระบบตัวกรองช่วงเวลาดูยอดขายย้อนหลัง (วันนี้, 7 วัน, เดือน, ปี, กำหนดวันเอง)\n• เพิ่มระบบบริหารต้นทุนคงที่ & เงินเดือน (Fixed Overhead) แบบเกลี่ยรายวัน และไม่กระทบตัวเลขในอดีต\n• เพิ่มการ์ดแสดงกำไรสุทธิแท้จริง (True Net Profit) หลังหักเงินเดือนและค่าเช่า\n• เพิ่มการ์ดแจ้งเตือนวัตถุดิบใกล้หมดที่หน้าร้านรายงานตอนปิดร้าน"
   }
 }
