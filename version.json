@@ -1,13 +1,13 @@
 {
   "pos": {
-    "versionCode": 6,
-    "versionName": "1.0.5",
+    "versionCode": 7,
+    "versionName": "1.0.6",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_POS.apk",
-    "changelog": "• ปรับการ์ดเมนูอาหารให้ราคาอยู่บรรทัดเดียวกับชื่อเมนู (กะทัดรัด ประหยัดเนื้อที่หน้าจอลง 50%)\n• เพิ่มระบบสร้าง 'สลิปภาพสรุปปิดร้าน & ใบสั่งของสด' อัตโนมัติ (100% Offline Canvas)\n• สามารถกดบันทึกรูปลงเครื่อง หรือกดแชร์ส่งเข้า LINE ได้ทันทีใน 1 วินาที\n• เชื่อมโยงเงินทอนตั้งต้นเข้าสู่การคำนวณเงินสดตอนปิดร้าน"
+    "changelog": "• จัดวางอิโมจิ + ชื่อรายการ + ราคา ให้อยู่ในแถวเดียวกันบนบรรทัดเดียวอย่างสมบูรณ์แบบ\n• แสดงคำแปลพม่าเป็นแถวย่อยอย่างเป็นระเบียบ (และซ่อนเนียนสนิท 100% เมื่อปิดภาษาพม่า)\n• ระบบสร้างสลิปภาพสรุปปิดร้าน & ใบสั่งของสดอัตโนมัติ พร้อมส่งเข้า LINE ได้ทันที"
   },
   "boss": {
-    "versionCode": 6,
-    "versionName": "1.0.5",
+    "versionCode": 7,
+    "versionName": "1.0.6",
     "apkUrl": "https://raw.githubusercontent.com/projectbtwentytwo-art/blfoodshop-pos/main/apk/BLFoodShop_Boss.apk",
     "changelog": "• ปรับปรุงการแสดงผลเมนูแบบกะทัดรัด\n• รองรับระบบรายงานปิดร้านและเช็คลิสต์ของสดล่าสุด"
   }
